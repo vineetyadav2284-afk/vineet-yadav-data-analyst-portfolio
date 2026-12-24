@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vineet Yadav | Data Analyst Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+nav {
+    padding: 22px 0;
+    border-bottom: 1px solid #263247;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #60a5fa;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    padding: 100px 0;
+}
+
+.tag {
+    color: #60a5fa;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 15px 0;
+    line-height: 1.2;
+}
+
+h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #aab7ca;
+    max-width: 700px;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 23px;
+    background: #2563eb;
+    color: white;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+section {
+    padding: 65px 0;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.about {
+    color: #aab7ca;
+    max-width: 850px;
+}
+
+.skills, .projects, .experience {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #151f31;
+    border: 1px solid #29364c;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab7ca;
+    font-size: 15px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.contact {
+    text-align: center;
+    background: #151f31;
+    border-radius: 15px;
+    padding: 45px 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8190a8;
+    border-top: 1px solid #263247;
+}
+
+@media(max-width: 600px) {
+    nav a {
+        margin-left: 8px;
+        font-size: 13px;
+    }
+    .hero {
+        padding: 65px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container">
+<div class="logo">VINEET YADAV</div>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<header class="hero container">
+<div class="tag">DATA ANALYST PORTFOLIO</div>
+
+<h1>Hi, I'm <span>Vineet Yadav</span></h1>
+
+<h2>Data Analyst | Business Intelligence | Automation</h2>
+
+<p>
+Data Analyst with 7+ years of experience across
+E-commerce, FMCG, Food-Tech and Financial Services.
+Passionate about transforming raw data into meaningful
+business insights through analytics, reporting and automation.
+</p>
+
+<a href="#projects" class="btn">Explore My Projects →</a>
+</header>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+
+<p class="about">
+I am a Data Analyst with hands-on experience in business
+reporting, data analysis, dashboard development and
+automation. I work with business data to identify trends,
+monitor performance and support data-driven decisions.
+
+My focus is on building practical analytical solutions
+that help businesses improve performance and efficiency.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="card">
+<h3>SQL</h3>
+<p>Data extraction, queries, joins and analysis.</p>
+</div>
+
+<div class="card">
+<h3>Python</h3>
+<p>Data processing, automation and analysis.</p>
+</div>
+
+<div class="card">
+<h3>Power BI</h3>
+<p>Interactive dashboards, DAX and visualization.</p>
+</div>
+
+<div class="card">
+<h3>Advanced Excel</h3>
+<p>Power Query, VBA, Pivot Tables and reporting.</p>
+</div>
+
+<div class="card">
+<h3>E-commerce Analytics</h3>
+<p>Amazon Seller Central, Flipkart and Meesho analytics.</p>
+</div>
+
+<div class="card">
+<h3>Data Automation</h3>
+<p>Automated reporting and business intelligence workflows.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+<h3>Amazon Seller Central Dashboard</h3>
+<p>
+Interactive Amazon B2C and B2B dashboard covering
+Sales, Traffic, Marketing, Inventory, P&L,
+ROAS, ACOS and TACOS.
+</p>
+<a class="project-link"
+href="https://vineetyadav2284-afk.github.io/Amazon-dashboard-/"
+target="_blank">
+View Live Dashboard →
+</a>
+</div>
+
+<div class="card">
+<h3>Power BI Projects</h3>
+<p>
+Business intelligence dashboards, KPI monitoring
+and interactive business reporting.
+</p>
+<p>More projects coming soon.</p>
+</div>
+
+<div class="card">
+<h3>SQL & Python Automation</h3>
+<p>
+Data analysis, database queries and automated
+data processing workflows.
+</p>
+<p>More projects coming soon.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="experience">
+<div class="container">
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="card">
+<h3>Data Analytics & Business Reporting</h3>
+<p>
+7+ years of professional experience across
+E-commerce, FMCG, Food-Tech and Financial Services.
+</p>
+<p>
+Business reporting, dashboard development,
+performance analysis and reporting automation.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact">
+<h2 class="section-title">Let's Connect</h2>
+<p>Interested in Data Analytics opportunities and collaborations.</p>
+
+<a class="btn" href="https://www.linkedin.com/" target="_blank">
+Connect on LinkedIn
+</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Vineet Yadav | Data Analyst Portfolio</p>
+<p>Built with HTML & CSS</p>
+</footer>
+
+</body>
+</html>
